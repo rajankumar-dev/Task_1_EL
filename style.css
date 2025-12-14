@@ -1,0 +1,24 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+.header{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(171, 118, 11);
+    color: white;
+}
+.logo {
+    margin-left: 10rem;
+    color: white;
+}
+ul {
+    display: flex;
+    gap: 2rem;
+    margin-right:8rem;
+    list-style: none;
+    font-size: large;
+    padding-top: 0.20rem;
+}
