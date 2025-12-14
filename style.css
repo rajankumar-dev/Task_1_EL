@@ -56,4 +56,35 @@ img{
     background-color: rgb(171, 118, 11);
     border: none;
     border-radius: 0.25rem ;
+    cursor: pointer;
+}
+button:hover {
+    font-size: x-large;
+}
+
+
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgb(171, 118, 11);
+    color: white;
+    font-size: large;
+    margin-top: 4rem;
+}
+.footer ul a {
+    color: white;
+    font-size: large;
+    margin-top: 4rem;
+}
+.ul-1 {
+    margin-top: 2rem;
+}
+a {
+    text-decoration: none;
+    color: white;
+}
+a:hover{
+    text-decoration: underline;
 }
